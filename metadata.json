@@ -1,0 +1,6 @@
+{
+  "name": "Wisdom DSP",
+  "description": "Android controller for WISDOM DX-2060 / DX-2069 DLMS DSP processor with Gain, Gate, Comp, Delay, Matrix, 8/9-band PEQ, and real TCP/IP & USB RS232 protocol.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

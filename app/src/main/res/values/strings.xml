@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wisdom DSP</string>
+    <string name="app_full_title">WISDOM DX-2060 DSP Processor Editor V1.03</string>
+    <string name="cd_fader">Fader control</string>
+    <string name="cd_meter">Level meter</string>
+    <string name="cd_delay_knob">Delay indicator</string>
+    <string name="cd_eq_graph">Equalizer frequency response graph</string>
+    <string name="cd_status_indicator">Connection status</string>
+</resources>
